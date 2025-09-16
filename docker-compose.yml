@@ -1,0 +1,27 @@
+version: '3'
+
+services:
+    event_detection_label_studio:
+        image: heartexlabs/label-studio:latest
+        container_name: event_detection_label_studio
+        environment:
+            - LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
+            - LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT=/label-studio/files
+        ports:
+            - "8080:8080"
+        volumes:
+            - ./data/raw:/label-studio/files/raw
+            - ./data/label_studio:/label-studio/data
+            - ./data/label/export:/label-studio/files/export
+
+    event_detection_labelling_container:
+        image: event_detection_labelling_image
+        container_name: event_detection_labelling_container
+        build:
+            network: host
+            dockerfile: Dockerfile
+            context: .
+        
+        tty: true
+        volumes:
+            - .:/workspace
