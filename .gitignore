@@ -1,0 +1,15 @@
+# Byte-compiled / optimised / DLL files
+__pycache__/
+
+# VS Code
+.vscode/
+
+# exclude data
+data/**
+
+# keep the structure of data folder
+!/data/
+
+!/data/*/
+
+!/data/**/.gitkeep
