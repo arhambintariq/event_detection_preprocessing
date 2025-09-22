@@ -80,6 +80,6 @@ if __name__ == "__main__":
         val_dir = os.path.join(val_directory, label)
         test_dir = os.path.join(test_directory, label)
 
-        split_dataset(source_dir, train_dir, val_dir, test_dir)
+        split_dataset(source_dir, train_dir, val_dir, test_dir, train_ratio=cfg.TRAIN_RATIO, val_ratio=cfg.VAL_RATIO)
 
         print(f"Split dataset for label '{label}' into train, val, and test sets.")

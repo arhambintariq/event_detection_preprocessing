@@ -44,6 +44,10 @@ class MainConfig():
     EVENT_START = 15
     FADE_LEN = 10
 
+    # settings 4_split_data.py
+    TRAIN_RATIO = 0.6
+    VAL_RATIO = 0.2
+    
     # window generation settings
     WINDOW_SIZE = 12.0 # in seconds
     STEP_SIZE = 0.5 # in seconds
