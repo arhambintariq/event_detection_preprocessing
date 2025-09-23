@@ -324,6 +324,7 @@ Applies data augmentation (noise, time warping) to improve generalisation.
 ---
 
 #### 6. `generate_spectrograms.py`
+
 Generates spectrograms using a sliding window. Produces both window-level and sample-level test sets.
 
 <details>
