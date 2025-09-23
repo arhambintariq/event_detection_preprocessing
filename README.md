@@ -119,7 +119,7 @@ Here is the pre-defined configuration used to label the data for the event detec
         <Label value="B" background="#FFC069"/>
         <Label value="C" background="#D3F261"/>
         <Label value="D" background="#5CDBD3"/>
-      	<Label value="E" background="#B37FEB"/>
+        <Label value="E" background="#B37FEB"/>
     </TimeSeriesLabels>
 
     <!-- Object tag for time series data source -->
@@ -128,7 +128,7 @@ Here is the pre-defined configuration used to label the data for the event detec
         <!-- Channel column="A_x" units="g" displayFormat=",.1f" strokeColor="#ff7f0e" legend="A_x"/ -->
         <!-- Channel column="A_y" units="g" displayFormat=",.1f" strokeColor="#5CDBD3" legend="A_y"/ -->
         <!-- Channel column="B_x" units="g" displayFormat=",.1f" strokeColor="#389E0D" legend="B_x"/ -->
-      	<!-- Channel column="B_y" units="g" displayFormat=",.1f" strokeColor="#9E3DFF" legend="B_y"/ -->
+        <!-- Channel column="B_y" units="g" displayFormat=",.1f" strokeColor="#9E3DFF" legend="B_y"/ -->
     </TimeSeries>
 </View>
 ```
@@ -256,7 +256,7 @@ Generates fixed-length time series by padding events with noise. Assigns labels 
 
 **Input:**  
 
-- `data/raw_events/vibration/`  (csv files containing events in range 3-20 seconds)
+- `data/interim/vibration/events/` (csv files containing events in range 8-12 seconds)
 
 **Output:**
 
